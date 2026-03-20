@@ -1,0 +1,15 @@
+nltk==3.9.3
+spacy==3.8.11
+pymorphy3==2.0.6
+pymorphy3-dicts-uk==2.4.1.1.1663094765
+stop-words==2025.11.4
+scikit-learn>=1.8.0
+numpy>=2.4.0
+pandas>=3.0.0
+matplotlib>=3.10.0
+scipy>=1.17.0
+requests>=2.32.0
+
+# spaCy моделі (встановлювати окремо):
+# python -m spacy download uk_core_news_sm
+# python -m spacy download en_core_web_sm
